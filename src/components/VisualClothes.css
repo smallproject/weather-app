@@ -1,0 +1,12 @@
+.visual {
+    font-size: 60px;
+    margin-top: 20px;
+    opacity: 0;
+    transform: scale(0.5);
+    transition: 0.5s ease;
+}
+
+.visual.show {
+    opacity: 1;
+    transform: scale(1);
+}
